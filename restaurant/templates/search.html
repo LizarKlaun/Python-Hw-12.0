@@ -1,0 +1,12 @@
+<h1>Search Results</h1>
+
+<form method="get">
+    <input type="text" name="q" value="{{ query }}">
+    <button type="submit">Search</button>
+</form>
+
+<ul>
+    {% for r in restaurants %}
+        <li>{{ r.name }} — {{ r.specialization }}</li>
+    {% endfor %}
+</ul>

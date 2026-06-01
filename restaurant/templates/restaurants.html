@@ -1,0 +1,19 @@
+<h1>Restaurants</h1>
+
+<a href="/add/">Add restaurant</a>
+
+<form method="get" action="/search/">
+    <input type="text" name="q" placeholder="Search specialization">
+    <button type="submit">Search</button>
+</form>
+
+<ul>
+    {% for r in restaurants %}
+        <li>
+            <b>{{ r.name }}</b> — {{ r.specialization }}
+
+            <a href="/edit/{{ r.id }}/">Edit</a>
+            <a href="/delete/{{ r.id }}/">Delete</a>
+        </li>
+    {% endfor %}
+</ul>
